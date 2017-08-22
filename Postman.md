@@ -119,3 +119,5 @@
 	]
 }
 ```
+
+- Press send button.
