@@ -14,6 +14,10 @@
 
 - Download forecasted data.
 
+### `/mail/`
+
+- Send mail.
+
 ## How to test
 
 - Import this.
@@ -53,7 +57,7 @@
 				],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n        \"Data\": [20.0, 30.0, 401.0, 50.0, 60.0],\n        \"Date\": [\"2017-08-11\", \"2017-08-12\", \"2017-08-13\", \"2017-08-14\", \"2017-08-15\"],\n        \"Day\": 4\n}"
+					"raw": "{\n        \"Data\": [20.0, 30.0, 401.0, 50.0, 60.0, 70.0],\n        \"Date\": [\"2017-08-11\", \"2017-08-12\", \"2017-08-13\", \"2017-08-14\", \"2017-08-15\", \"2017-08-16\"],\n        \"Day\": 2\n}"
 				},
 				"description": ""
 			},
@@ -74,6 +78,39 @@
 				"body": {
 					"mode": "raw",
 					"raw": "{\n        \"ProcessId\": 2\n}"
+				},
+				"description": ""
+			},
+			"response": []
+		},
+		{
+			"name": "메일 전송",
+			"request": {
+				"url": "127.0.0.1:5000/mail/",
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Anonymous",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "Anonymous@example.com",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "message",
+							"value": "Example mail message",
+							"description": "",
+							"type": "text"
+						}
+					]
 				},
 				"description": ""
 			},
