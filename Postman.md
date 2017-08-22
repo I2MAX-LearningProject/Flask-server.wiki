@@ -1,6 +1,20 @@
 # Postman info
 
-## Testing service
+## Link
+
+### `/`
+
+- Print main web page.
+
+### `/upload/`
+
+- Upload test data.
+
+### `/forecast/`
+
+- Download forecasted data.
+
+## How to test
 
 - Import this.
 
