@@ -20,7 +20,8 @@
 
 ## How to test
 
-- Import this.
+- Run server program in local.
+- Import this in postman.
 
 ```
 {
